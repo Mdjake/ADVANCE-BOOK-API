@@ -1,7 +1,6 @@
 fastapi
 uvicorn[standard]
 pydantic
-pydantic-settings
 libgen-api-enhanced
 httpx
 python-multipart
